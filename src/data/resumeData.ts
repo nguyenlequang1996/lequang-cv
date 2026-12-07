@@ -4,7 +4,7 @@ export const RESUME_DATA: Record<Language, ResumeContent> = {
   en: {
     name: 'NGUYỄN LÊ QUANG',
     roleTitle: 'Full Stack Developer',
-    profileImage: '/profile.png',
+    profileImage: `${import.meta.env.BASE_URL}profile.png`,
     contact: {
       email: 'lequang.dev@gmail.com',
       phone: '0367634325',
@@ -155,7 +155,7 @@ export const RESUME_DATA: Record<Language, ResumeContent> = {
   vi: {
     name: 'NGUYỄN LÊ QUANG',
     roleTitle: 'Full Stack Developer',
-    profileImage: '/profile.png',
+    profileImage: `${import.meta.env.BASE_URL}profile.png`,
     contact: {
       email: 'lequang.dev@gmail.com',
       phone: '0367634325',
