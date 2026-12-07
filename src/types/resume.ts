@@ -37,7 +37,6 @@ export interface CertificationItem {
 }
 
 export interface UiLabels {
-  downloadPdf: string;
   previewA4: string;
   closePreview: string;
   printNow: string;
@@ -51,6 +50,12 @@ export interface UiLabels {
   };
   currentBadge: string;
   yearsExpBadge: string;
+  experienceDuration: {
+    year: string;
+    years: string;
+    month: string;
+    months: string;
+  };
 }
 
 export interface ResumeContent {

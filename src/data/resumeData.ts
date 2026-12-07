@@ -136,8 +136,7 @@ export const RESUME_DATA: Record<Language, ResumeContent> = {
       },
     ],
     ui: {
-      downloadPdf: 'Download PDF (A4)',
-      previewA4: 'Preview A4',
+      previewA4: 'View as A4',
       closePreview: 'Close',
       printNow: 'Save / Print A4 PDF',
       a4PreviewHint: 'Minimalist A4 layout optimized for 1-page PDF export.',
@@ -150,6 +149,12 @@ export const RESUME_DATA: Record<Language, ResumeContent> = {
       },
       currentBadge: 'Current',
       yearsExpBadge: '8+ Years Exp',
+      experienceDuration: {
+        year: 'year',
+        years: 'years',
+        month: 'month',
+        months: 'months',
+      },
     },
   },
   vi: {
@@ -287,8 +292,7 @@ export const RESUME_DATA: Record<Language, ResumeContent> = {
       },
     ],
     ui: {
-      downloadPdf: 'Tải CV (PDF A4)',
-      previewA4: 'Xem trước A4',
+      previewA4: 'Xem ở dạng A4',
       closePreview: 'Đóng',
       printNow: 'Lưu / In PDF A4',
       a4PreviewHint: 'Bố cục A4 tối giản được tối ưu để xuất file PDF sắc nét.',
@@ -301,6 +305,12 @@ export const RESUME_DATA: Record<Language, ResumeContent> = {
       },
       currentBadge: 'Hiện tại',
       yearsExpBadge: '8+ Năm kinh nghiệm',
+      experienceDuration: {
+        year: 'năm',
+        years: 'năm',
+        month: 'tháng',
+        months: 'tháng',
+      },
     },
   },
 };

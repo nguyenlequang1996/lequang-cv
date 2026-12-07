@@ -8,7 +8,7 @@ import { A4ResumeSheet } from './components/A4ResumeSheet';
 const A4PreviewModal = React.lazy(() => import('./components/A4PreviewModal'));
 
 export function App() {
-  const [lang, setLang] = useState<Language>('vi');
+  const [lang, setLang] = useState<Language>('en');
   const [systemDarkMode, setSystemDarkMode] = useState<boolean>(
     () => window.matchMedia('(prefers-color-scheme: dark)').matches,
   );
@@ -47,12 +47,8 @@ export function App() {
   }, []);
 
   const handleCycleTheme = useCallback(() => {
-    setThemeMode((current) => {
-      if (current === 'system') return systemDarkMode ? 'light' : 'dark';
-      if (current === 'light') return 'dark';
-      return 'system';
-    });
-  }, [systemDarkMode]);
+    setThemeMode(darkMode ? 'light' : 'dark');
+  }, [darkMode]);
 
   const handleOpenPreview = useCallback(() => {
     setPreviewOpen(true);
@@ -83,23 +79,15 @@ export function App() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
       <Navbar
-        name={resume.name}
         lang={lang}
         darkMode={darkMode}
         ui={resume.ui}
         onToggleLang={handleToggleLang}
         onToggleDark={handleCycleTheme}
         onPreviewA4={handleOpenPreview}
-        onDownloadPdf={handleDownloadPdf}
       />
 
       <ModernPortfolio data={resume} />
-
-      <footer className="no-print mt-12 border-t border-slate-200 bg-slate-900 px-4 py-8 text-slate-200 sm:px-6 dark:border-slate-800">
-        <p className="mx-auto max-w-6xl text-sm font-medium">
-          {resume.name} <span aria-hidden="true" className="text-slate-400">/</span> {resume.roleTitle}
-        </p>
-      </footer>
 
       <A4ResumeSheet data={resume} />
 

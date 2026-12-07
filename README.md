@@ -1,12 +1,6 @@
 # CV cá nhân
 
-Trang CV song ngữ Anh–Việt của Nguyễn Lê Quang, xây dựng bằng React, TypeScript, Vite và Tailwind CSS.
-
-## Chức năng
-
-- Chuyển đổi nội dung giữa tiếng Anh và tiếng Việt.
-- Đổi giao diện sáng/tối.
-- Xem trước và lưu CV dưới dạng PDF khổ A4.
+Trang CV của Nguyễn Lê Quang, xây dựng bằng React, TypeScript, Vite và Tailwind CSS.
 
 ## Chạy trên máy cá nhân
 

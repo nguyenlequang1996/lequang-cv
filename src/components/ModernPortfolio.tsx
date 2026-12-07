@@ -33,6 +33,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { ResumeContent, SkillTone } from '../types/resume';
+import { formatExperienceDuration, getExperienceDuration } from '../utils/experienceDuration';
 
 interface ModernPortfolioProps {
   data: ResumeContent;
@@ -192,7 +193,7 @@ const ModernPortfolioComponent: React.FC<ModernPortfolioProps> = ({ data }) => {
                       </p>
                     </div>
 
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center justify-end gap-2">
                       {exp.isCurrent && (
                         <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-400">
                           {data.ui.currentBadge}
@@ -200,6 +201,12 @@ const ModernPortfolioComponent: React.FC<ModernPortfolioProps> = ({ data }) => {
                       )}
                       <span className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
                         {exp.period}
+                      </span>
+                      <span className="text-xs text-slate-500 dark:text-slate-400">
+                        {formatExperienceDuration(
+                          getExperienceDuration(exp),
+                          data.ui.experienceDuration,
+                        )}
                       </span>
                     </div>
                   </div>
