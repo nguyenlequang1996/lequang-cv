@@ -25,10 +25,17 @@ const A4ResumeSheetComponent: React.FC<A4ResumeSheetProps> = ({ data, isPreview 
               {data.roleTitle}
             </p>
           </div>
-          <div className="shrink-0 text-right text-[10.5px] leading-snug text-slate-700">
-            <div>{data.contact.email}</div>
-            <div>{data.contact.phone}</div>
-            <div>{data.contact.location}</div>
+          <div className="flex shrink-0 flex-col items-end gap-1 text-right text-[10.5px] leading-snug text-slate-700">
+            <div>
+              <div>{data.contact.email}</div>
+              <div>{data.contact.phone}</div>
+              <div>{data.contact.location}</div>
+            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}qrcode.png`}
+              alt="Mã QR để xem CV"
+              className="h-[15mm] w-[15mm] rounded-sm border border-slate-300 object-contain"
+            />
           </div>
           <img
             src={data.profileImage}

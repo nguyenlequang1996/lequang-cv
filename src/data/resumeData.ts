@@ -162,7 +162,7 @@ export const RESUME_DATA: Record<Language, ResumeContent> = {
       location: 'Quận 10, TP. Hồ Chí Minh',
     },
     summary:
-      'Lập trình viên Full Stack với hơn 8 năm kinh nghiệm thiết kế và phát triển các hệ thống doanh nghiệp, ngân hàng và ứng dụng web quy mô lớn. Nền tảng vững chắc về toán học, thuật toán và tư duy xử lý dữ liệu, làm chủ quy trình phát triển trọn vẹn từ Frontend đến Backend với React, Next.js, Node.js, .NET, Oracle và PostgreSQL.',
+      'Lập trình viên Full Stack với hơn 8 năm kinh nghiệm thiết kế và phát triển các hệ thống doanh nghiệp, ngân hàng và ứng dụng web quy mô lớn. Nền tảng vững chắc về thuật toán và tư duy xử lý dữ liệu, làm chủ quy trình phát triển trọn vẹn từ Frontend đến Backend với React, Next.js, Node.js, .NET, Oracle và PostgreSQL.',
     skills: [
       {
         category: 'Frontend',
