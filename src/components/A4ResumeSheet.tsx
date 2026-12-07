@@ -113,7 +113,7 @@ const A4ResumeSheetComponent: React.FC<A4ResumeSheetProps> = ({ data, isPreview 
           </h2>
           <div className="mt-1.5 space-y-2.5">
             {data.experiences.map((exp) => (
-              <div key={exp.id} className="pb-4">
+              <div key={exp.id} className="pb-2">
                 <div className="flex items-baseline justify-between gap-2">
                   <h3 className="text-xs font-bold text-slate-900">
                     {exp.company}
